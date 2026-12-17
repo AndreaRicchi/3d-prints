@@ -1,0 +1,10 @@
+# Exported meshes and sliced files: regenerate them from the .scad.
+# Plain .3mf projects stay tracked, because they hold hand-made slicer settings.
+*.stl
+*.gcode
+*.gcode.3mf
+
+# Phone photos: large, and they contain GPS coordinates
+IMG_*
+
+*.swp
