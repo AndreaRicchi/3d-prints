@@ -15,6 +15,10 @@ The spout tip rests on a stop inside the socket, and the water spreads in the
 cone behind the face. The outer holes lean outward, so the shower is wider
 than the head.
 
+Printed in December 2026. The shower rose is the one in use: it stays on the
+spout and gives a shower wider than the head. The fine rose prints with all
+holes open, but the water does not come out smoothly.
+
 ## Parts
 
 | `part` | What it is |
@@ -49,7 +53,7 @@ supports.
 
    The right one goes on by hand with a firm push, lets the tip reach the
    bottom, and stays on when the strip hangs from the spout and is shaken. The
-   model uses 0.2.
+   model uses 0.2, which was the best socket on the printed strip.
 2. **`shower`** or **`fine`**: fill the can and pour. Every hole should give a
    jet, and the rose should stay on and not drip at the socket.
 

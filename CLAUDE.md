@@ -78,7 +78,7 @@ values for a new print, and add a row after each new result.
 |---|---|---|
 | Hex hole for a 4 mm bit shank | not known yet (model uses 0.3 in total) | `ifixit-box` `fit` |
 | Sliding lid in a 45 degree groove | not known yet (model uses 0.35 per side) | `ifixit-box` `fit` |
-| Push-on socket over a 12.3 mm spout tip | not known yet (model uses 0.2 on the diameter) | `watering-can-rose` `fit` |
+| Push-on socket over a 12.3 mm spout tip, 6 mm deep | 0.2 on the diameter: tight, goes on by hand | `watering-can-rose` `fit`, 2026-12-22 |
 
 ## Photos
 

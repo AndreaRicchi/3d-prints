@@ -6,7 +6,7 @@ Bambu Lab A1. Each folder is one print, with its own README.
 | Print | What it is | Status |
 |---|---|---|
 | [ifixit-box](ifixit-box/README.md) | Sliding-lid box for the iFixit 54-bit kit and three extra tools | Designed, test prints pending |
-| [watering-can-rose](watering-can-rose/README.md) | Push-on rose for a watering can with a 12.3 mm spout tip, in a shower and a fine version | Designed, test prints pending |
+| [watering-can-rose](watering-can-rose/README.md) | Push-on rose for a watering can with a 12.3 mm spout tip, in a shower and a fine version | Printed: the shower rose is in use, the fine rose does not pour smoothly |
 
 ## Export and print
 
